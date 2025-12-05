@@ -1,0 +1,77 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+*.pem
+*.token
+
+# ngrok config (contains tokens)
+.ngrok2/
+.ngrok/
+ngrok.yml
+
+# Node.js
+node_modules/
+dist/
+build/
+.npm/
+.pnpm-store/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE / editor settings
+.vscode/
+.vscode/*
+.idea/
+*.swp
+
+# Temporary files
+*.tmp
+*.temp
+*.cache/
+.cache/
+
+# MacOS / Linux
+*.out
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.coverage
+coverage-final.json
+covprofile
+
+# Test results
+test-results/
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
